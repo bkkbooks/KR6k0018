@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0018/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十誦比丘尼波羅提木叉戒本
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1437.xml
+    old_id: T23n1437
+hash: sha256:6bbc5d11fb841a8f3fc8041672e20a79278315848ddfb1d0334922ab33009569

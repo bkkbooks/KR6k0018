@@ -1,0 +1,119 @@
+canonical_identifier: bkk:krp/KR6k0018/v1
+canonical_location: https://kanripo.org/bkk/KR6k0018/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十誦比丘尼波羅提木叉戒本
+  identifiers:
+    alt_id:
+    - T23n1437
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1437.xml
+    old_id: T23n1437
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0018_000.yaml, hash: 'sha256:6bbc5d11fb841a8f3fc8041672e20a79278315848ddfb1d0334922ab33009569'}
+  - {seq: 1, filename: KR6k0018_001.yaml, hash: 'sha256:90a7717d171d89a664e0341a473c63b44a3f7257d200bda6e1a4f9bda4c0563e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0018_001.markers.yaml, hash: 'sha256:9edcee3c4be68eb920847cc7df917db08a7546137e639d862364888d39beb594'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10543
+  label: '十誦比丘尼波羅提木叉戒本
+
+    一卷'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 1 說法章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-2
+    span:
+    - body
+    - 42
+    - 42
+  label: 2 教戒章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-3
+    span:
+    - body
+    - 87
+    - 87
+  label: 3 會坐章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-4
+    span:
+    - body
+    - 132
+    - 132
+  label: 4 供養章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-5
+    span:
+    - body
+    - 277
+    - 277
+  label: 5 和眾章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0018_T_001-mulu-6
+    span:
+    - body
+    - 321
+    - 321
+  label: 6 淨眾章
+  type: mulu
+  level: 1
+hash: sha256:ace721861ccb101f5601da6480222a05f903f41df2900a575aca0e736d59d792
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

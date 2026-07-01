@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR6k0018/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6k0018_T_000-0479a07, ed: T, 'n': 0479a07}
+  - {type: line-break, offset: 0, content: '', id: KR6k0018_T_000-0479a08, ed: T, 'n': 0479a08}
+  - {type: line-break, offset: 0, content: '', id: KR6k0018_T_000-0479a09, ed: T, 'n': 0479a09}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6k0018_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6k0018_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6k0018_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6k0018_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '4', id: KR6k0018_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '3', id: KR6k0018_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '7', id: KR6k0018_T_000-bkkpn7}
+  - {type: line-break, offset: 0, content: '', id: KR6k0018_T_000-0479a10, ed: T, 'n': 0479a10}
+  body: []
+  back: []
+hash: sha256:61860775aed03d3273453ded88d8dd194cbb9df1c65e4d507cad4788ec3b33d6
