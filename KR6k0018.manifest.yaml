@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0018_000.yaml, hash: 'sha256:6bbc5d11fb841a8f3fc8041672e20a79278315848ddfb1d0334922ab33009569'}
-  - {seq: 1, filename: KR6k0018_001.yaml, hash: 'sha256:90a7717d171d89a664e0341a473c63b44a3f7257d200bda6e1a4f9bda4c0563e'}
+  - {seq: 1, filename: KR6k0018_001.yaml, hash: 'sha256:243299f0137d23ed48a7f14c1d0b0e08aee7b79ce04a6c4828972d6f645f3de2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0018_001.markers.yaml, hash: 'sha256:9edcee3c4be68eb920847cc7df917db08a7546137e639d862364888d39beb594'}
+  - {seq: 0, role: markers, filename: assets/KR6k0018_000.markers.yaml, hash: 'sha256:61860775aed03d3273453ded88d8dd194cbb9df1c65e4d507cad4788ec3b33d6'}
+  - {seq: 1, role: markers, filename: assets/KR6k0018_001.markers.yaml, hash: 'sha256:b961440d75fd6fd6d84bd1b190a61635f8f71dc98f6df3dccf0a399e28e47ee7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -113,7 +114,4 @@ table_of_contents:
   label: 6 淨眾章
   type: mulu
   level: 1
-hash: sha256:ace721861ccb101f5601da6480222a05f903f41df2900a575aca0e736d59d792
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5977596671d5377e2d75e0e95e14448ce0330a35b5900f388f1d66d3fbfa1692
