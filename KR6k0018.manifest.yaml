@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0018/v1
 canonical_location: https://kanripo.org/bkk/KR6k0018/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十誦比丘尼波羅提木叉戒本
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0018_000.yaml, hash: 'sha256:6bbc5d11fb841a8f3fc8041672e20a79278315848ddfb1d0334922ab33009569'}
-  - {seq: 1, filename: KR6k0018_001.yaml, hash: 'sha256:243299f0137d23ed48a7f14c1d0b0e08aee7b79ce04a6c4828972d6f645f3de2'}
+  - {seq: 1, filename: KR6k0018_001.yaml, hash: 'sha256:b0578123eba6c44f83e7fc3310f599683fc9d26e5e2b2be4f82afe9a380cf52a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0018_000.markers.yaml, hash: 'sha256:61860775aed03d3273453ded88d8dd194cbb9df1c65e4d507cad4788ec3b33d6'}
-  - {seq: 1, role: markers, filename: assets/KR6k0018_001.markers.yaml, hash: 'sha256:b961440d75fd6fd6d84bd1b190a61635f8f71dc98f6df3dccf0a399e28e47ee7'}
+  - {seq: 1, role: markers, filename: assets/KR6k0018_001.markers.yaml, hash: 'sha256:78a2be2f8d7aed1def78072ca5c5c57aff3412cbf737cb5219835e11096b0739'}
 table_of_contents:
 - ref:
     seq: 1
@@ -114,4 +114,7 @@ table_of_contents:
   label: 6 淨眾章
   type: mulu
   level: 1
-hash: sha256:5977596671d5377e2d75e0e95e14448ce0330a35b5900f388f1d66d3fbfa1692
+hash: sha256:2788fbb241f8340e256cb135280de5db063626d93be87eab240a6f9db49f7e9d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
